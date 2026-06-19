@@ -1,0 +1,167 @@
+{
+  "name": "markupsafe",
+  "version": "3.0.3",
+  "build": "py311h3f79411_1",
+  "build_number": 1,
+  "channel": "https://conda.anaconda.org/conda-forge/win-64",
+  "subdir": "win-64",
+  "fn": "markupsafe-3.0.3-py311h3f79411_1.conda",
+  "md5": "f55de41c947bdd2ff9bbeffedf8089f7",
+  "url": "https://conda.anaconda.org/conda-forge/win-64/markupsafe-3.0.3-py311h3f79411_1.conda",
+  "sha256": "3d37fb1900e31131f84549560e7a4bfea5f39aa3ecd73345fef1f33975cf0baa",
+  "depends": [
+    "python >=3.11,<3.12.0a0",
+    "python_abi 3.11.* *_cp311",
+    "ucrt >=10.0.20348.0",
+    "vc >=14.3,<15",
+    "vc14_runtime >=14.44.35208"
+  ],
+  "constrains": [
+    "jinja2 >=3.0.0"
+  ],
+  "license": "BSD-3-Clause",
+  "timestamp": 1772445178723,
+  "size": 29362,
+  "_requested_specs": [],
+  "package_tarball_full_path": "C:\\Users\\vedan\\.conda\\pkgs\\markupsafe-3.0.3-py311h3f79411_1.conda",
+  "extracted_package_dir": "C:\\Users\\vedan\\.conda\\pkgs\\markupsafe-3.0.3-py311h3f79411_1",
+  "files": [
+    "Lib/site-packages/markupsafe-3.0.3.dist-info/INSTALLER",
+    "Lib/site-packages/markupsafe-3.0.3.dist-info/METADATA",
+    "Lib/site-packages/markupsafe-3.0.3.dist-info/RECORD",
+    "Lib/site-packages/markupsafe-3.0.3.dist-info/REQUESTED",
+    "Lib/site-packages/markupsafe-3.0.3.dist-info/WHEEL",
+    "Lib/site-packages/markupsafe-3.0.3.dist-info/direct_url.json",
+    "Lib/site-packages/markupsafe-3.0.3.dist-info/licenses/LICENSE.txt",
+    "Lib/site-packages/markupsafe-3.0.3.dist-info/top_level.txt",
+    "Lib/site-packages/markupsafe/__init__.py",
+    "Lib/site-packages/markupsafe/__pycache__/__init__.cpython-311.pyc",
+    "Lib/site-packages/markupsafe/__pycache__/_native.cpython-311.pyc",
+    "Lib/site-packages/markupsafe/_native.py",
+    "Lib/site-packages/markupsafe/_speedups.c",
+    "Lib/site-packages/markupsafe/_speedups.cp311-win_amd64.pyd",
+    "Lib/site-packages/markupsafe/_speedups.pyi",
+    "Lib/site-packages/markupsafe/py.typed"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "Lib/site-packages/markupsafe-3.0.3.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "Lib/site-packages/markupsafe-3.0.3.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "f0ae5dbb09d50fb5f7632c3d53f0220995ef76019e5892e0a545740136a4e3cb",
+        "size_in_bytes": 2764,
+        "sha256_in_prefix": "f0ae5dbb09d50fb5f7632c3d53f0220995ef76019e5892e0a545740136a4e3cb"
+      },
+      {
+        "_path": "Lib/site-packages/markupsafe-3.0.3.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "4caaac82bdba4def660cfd5f4570fe6356a6a429d021fc088a6c8b93ae433197",
+        "size_in_bytes": 1293,
+        "sha256_in_prefix": "4caaac82bdba4def660cfd5f4570fe6356a6a429d021fc088a6c8b93ae433197"
+      },
+      {
+        "_path": "Lib/site-packages/markupsafe-3.0.3.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "Lib/site-packages/markupsafe-3.0.3.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "421d9abc79e0dc577730af78b648fbb00ceaec178d3d8547a382020dc0545ee8",
+        "size_in_bytes": 101,
+        "sha256_in_prefix": "421d9abc79e0dc577730af78b648fbb00ceaec178d3d8547a382020dc0545ee8"
+      },
+      {
+        "_path": "Lib/site-packages/markupsafe-3.0.3.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "b8c952f3df770cb03dd9914b8b16880fbdcb1484ae7bad811d1b7d5ebc1b5374",
+        "size_in_bytes": 71,
+        "sha256_in_prefix": "b8c952f3df770cb03dd9914b8b16880fbdcb1484ae7bad811d1b7d5ebc1b5374"
+      },
+      {
+        "_path": "Lib/site-packages/markupsafe-3.0.3.dist-info/licenses/LICENSE.txt",
+        "path_type": "hardlink",
+        "sha256": "489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea",
+        "size_in_bytes": 1475,
+        "sha256_in_prefix": "489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea"
+      },
+      {
+        "_path": "Lib/site-packages/markupsafe-3.0.3.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "ab2d0f9637b9209bafb020637a32728430a310075c0cb2bfd9a81571ec7c67a5",
+        "size_in_bytes": 11,
+        "sha256_in_prefix": "ab2d0f9637b9209bafb020637a32728430a310075c0cb2bfd9a81571ec7c67a5"
+      },
+      {
+        "_path": "Lib/site-packages/markupsafe/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "bb57cb70d0b1d0ff04ecb4facf73977fa8a99d29a09ba69e7e77b9cbe77ba38d",
+        "size_in_bytes": 13248,
+        "sha256_in_prefix": "bb57cb70d0b1d0ff04ecb4facf73977fa8a99d29a09ba69e7e77b9cbe77ba38d"
+      },
+      {
+        "_path": "Lib/site-packages/markupsafe/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "36e49a123b3d47c6dfcd881908c17262207d70936fbe380e0d45dee023a48689",
+        "size_in_bytes": 25732,
+        "sha256_in_prefix": "36e49a123b3d47c6dfcd881908c17262207d70936fbe380e0d45dee023a48689"
+      },
+      {
+        "_path": "Lib/site-packages/markupsafe/__pycache__/_native.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "02f858cc45e0c6ec97d597bfeb0ccb29eec6cc30516f9c3388bfb0f812af4ba0",
+        "size_in_bytes": 646,
+        "sha256_in_prefix": "02f858cc45e0c6ec97d597bfeb0ccb29eec6cc30516f9c3388bfb0f812af4ba0"
+      },
+      {
+        "_path": "Lib/site-packages/markupsafe/_native.py",
+        "path_type": "hardlink",
+        "sha256": "8522ecf099b3e5aa9acae7a780927791d4f93f0369056a4aae6412762a67742f",
+        "size_in_bytes": 210,
+        "sha256_in_prefix": "8522ecf099b3e5aa9acae7a780927791d4f93f0369056a4aae6412762a67742f"
+      },
+      {
+        "_path": "Lib/site-packages/markupsafe/_speedups.c",
+        "path_type": "hardlink",
+        "sha256": "b77b42ea8555efe6e6294aaf08ee69552932f86f000885e958c689c2436d2638",
+        "size_in_bytes": 4327,
+        "sha256_in_prefix": "b77b42ea8555efe6e6294aaf08ee69552932f86f000885e958c689c2436d2638"
+      },
+      {
+        "_path": "Lib/site-packages/markupsafe/_speedups.cp311-win_amd64.pyd",
+        "path_type": "hardlink",
+        "sha256": "2d7efc71070714ccd2ea226eb05673bfc6ac9b5ca67743374885c70dbce8b835",
+        "size_in_bytes": 13312,
+        "sha256_in_prefix": "2d7efc71070714ccd2ea226eb05673bfc6ac9b5ca67743374885c70dbce8b835"
+      },
+      {
+        "_path": "Lib/site-packages/markupsafe/_speedups.pyi",
+        "path_type": "hardlink",
+        "sha256": "10d7756d87bb81b0547f6cb0c9858e194a675ce1cd27e7204cda9eb655bc8799",
+        "size_in_bytes": 41,
+        "sha256_in_prefix": "10d7756d87bb81b0547f6cb0c9858e194a675ce1cd27e7204cda9eb655bc8799"
+      },
+      {
+        "_path": "Lib/site-packages/markupsafe/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ]
+  },
+  "link": {
+    "source": "C:\\Users\\vedan\\.conda\\pkgs\\markupsafe-3.0.3-py311h3f79411_1",
+    "type": 1
+  }
+}

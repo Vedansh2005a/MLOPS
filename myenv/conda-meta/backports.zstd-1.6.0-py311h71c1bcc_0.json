@@ -1,0 +1,454 @@
+{
+  "name": "backports.zstd",
+  "version": "1.6.0",
+  "build": "py311h71c1bcc_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/win-64",
+  "subdir": "win-64",
+  "fn": "backports.zstd-1.6.0-py311h71c1bcc_0.conda",
+  "md5": "572691e3dbd869573222e9a91c07d5de",
+  "url": "https://conda.anaconda.org/conda-forge/win-64/backports.zstd-1.6.0-py311h71c1bcc_0.conda",
+  "sha256": "42c0ea81c8fd7fb514d8e94e5f0c99541cfed0df4b7aa960af9b39f10bf13e21",
+  "depends": [
+    "python",
+    "vc >=14.3,<15",
+    "vc14_runtime >=14.44.35208",
+    "ucrt >=10.0.20348.0",
+    "python_abi 3.11.* *_cp311",
+    "zstd >=1.5.7,<1.6.0a0"
+  ],
+  "constrains": [],
+  "license": "BSD-3-Clause AND MIT AND EPL-2.0",
+  "timestamp": 1781450835602,
+  "size": 245115,
+  "_requested_specs": [],
+  "package_tarball_full_path": "C:\\Users\\vedan\\.conda\\pkgs\\backports.zstd-1.6.0-py311h71c1bcc_0.conda",
+  "extracted_package_dir": "C:\\Users\\vedan\\.conda\\pkgs\\backports.zstd-1.6.0-py311h71c1bcc_0",
+  "files": [
+    "Lib/site-packages/backports/zstd/__init__.py",
+    "Lib/site-packages/backports/zstd/__init__.pyi",
+    "Lib/site-packages/backports/zstd/__pycache__/__init__.cpython-311.pyc",
+    "Lib/site-packages/backports/zstd/__pycache__/_compat.cpython-311.pyc",
+    "Lib/site-packages/backports/zstd/__pycache__/_shutil.cpython-311.pyc",
+    "Lib/site-packages/backports/zstd/__pycache__/_streams.cpython-311.pyc",
+    "Lib/site-packages/backports/zstd/__pycache__/_zstd.cpython-311.pyc",
+    "Lib/site-packages/backports/zstd/__pycache__/_zstdfile.cpython-311.pyc",
+    "Lib/site-packages/backports/zstd/__pycache__/tarfile.cpython-311.pyc",
+    "Lib/site-packages/backports/zstd/_cffi/__init__.py",
+    "Lib/site-packages/backports/zstd/_cffi/__pycache__/__init__.cpython-311.pyc",
+    "Lib/site-packages/backports/zstd/_cffi/__pycache__/_blocks_output_buffer.cpython-311.pyc",
+    "Lib/site-packages/backports/zstd/_cffi/__pycache__/_common.cpython-311.pyc",
+    "Lib/site-packages/backports/zstd/_cffi/__pycache__/buffer.cpython-311.pyc",
+    "Lib/site-packages/backports/zstd/_cffi/__pycache__/compressor.cpython-311.pyc",
+    "Lib/site-packages/backports/zstd/_cffi/__pycache__/decompressor.cpython-311.pyc",
+    "Lib/site-packages/backports/zstd/_cffi/__pycache__/zstddict.cpython-311.pyc",
+    "Lib/site-packages/backports/zstd/_cffi/_blocks_output_buffer.py",
+    "Lib/site-packages/backports/zstd/_cffi/_common.py",
+    "Lib/site-packages/backports/zstd/_cffi/buffer.py",
+    "Lib/site-packages/backports/zstd/_cffi/compressor.py",
+    "Lib/site-packages/backports/zstd/_cffi/decompressor.py",
+    "Lib/site-packages/backports/zstd/_cffi/zstddict.py",
+    "Lib/site-packages/backports/zstd/_compat.py",
+    "Lib/site-packages/backports/zstd/_shutil.py",
+    "Lib/site-packages/backports/zstd/_streams.py",
+    "Lib/site-packages/backports/zstd/_zstd.cp311-win_amd64.pyd",
+    "Lib/site-packages/backports/zstd/_zstd.py",
+    "Lib/site-packages/backports/zstd/_zstdfile.py",
+    "Lib/site-packages/backports/zstd/py.typed",
+    "Lib/site-packages/backports/zstd/tarfile.py",
+    "Lib/site-packages/backports/zstd/tarfile.pyi",
+    "Lib/site-packages/backports/zstd/zipfile/__init__.py",
+    "Lib/site-packages/backports/zstd/zipfile/__init__.pyi",
+    "Lib/site-packages/backports/zstd/zipfile/__main__.py",
+    "Lib/site-packages/backports/zstd/zipfile/__pycache__/__init__.cpython-311.pyc",
+    "Lib/site-packages/backports/zstd/zipfile/__pycache__/__main__.cpython-311.pyc",
+    "Lib/site-packages/backports/zstd/zipfile/_path/__init__.py",
+    "Lib/site-packages/backports/zstd/zipfile/_path/__init__.pyi",
+    "Lib/site-packages/backports/zstd/zipfile/_path/__pycache__/__init__.cpython-311.pyc",
+    "Lib/site-packages/backports/zstd/zipfile/_path/__pycache__/glob.cpython-311.pyc",
+    "Lib/site-packages/backports/zstd/zipfile/_path/glob.py",
+    "Lib/site-packages/backports/zstd/zipfile/_path/glob.pyi",
+    "Lib/site-packages/backports_zstd-1.6.0.dist-info/INSTALLER",
+    "Lib/site-packages/backports_zstd-1.6.0.dist-info/METADATA",
+    "Lib/site-packages/backports_zstd-1.6.0.dist-info/RECORD",
+    "Lib/site-packages/backports_zstd-1.6.0.dist-info/REQUESTED",
+    "Lib/site-packages/backports_zstd-1.6.0.dist-info/WHEEL",
+    "Lib/site-packages/backports_zstd-1.6.0.dist-info/direct_url.json",
+    "Lib/site-packages/backports_zstd-1.6.0.dist-info/licenses/LICENSE.txt",
+    "Lib/site-packages/backports_zstd-1.6.0.dist-info/licenses/LICENSE_zstd.txt",
+    "Lib/site-packages/backports_zstd-1.6.0.dist-info/top_level.txt"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "Lib/site-packages/backports/zstd/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "47cdd7c51b1c95138c51b308df07e85c4ba1d34e7ca3f42b2a96b35539330755",
+        "size_in_bytes": 9338,
+        "sha256_in_prefix": "47cdd7c51b1c95138c51b308df07e85c4ba1d34e7ca3f42b2a96b35539330755"
+      },
+      {
+        "_path": "Lib/site-packages/backports/zstd/__init__.pyi",
+        "path_type": "hardlink",
+        "sha256": "c797e569bcf75b4f16424eadcc50302135825566d4ef7b95bc2d975663fdc7ea",
+        "size_in_bytes": 8257,
+        "sha256_in_prefix": "c797e569bcf75b4f16424eadcc50302135825566d4ef7b95bc2d975663fdc7ea"
+      },
+      {
+        "_path": "Lib/site-packages/backports/zstd/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "9658e18f2b56ffd74e0ed517bdf87b9c7a1ec7e40aba6cc1c752081fdd697155",
+        "size_in_bytes": 12782,
+        "sha256_in_prefix": "9658e18f2b56ffd74e0ed517bdf87b9c7a1ec7e40aba6cc1c752081fdd697155"
+      },
+      {
+        "_path": "Lib/site-packages/backports/zstd/__pycache__/_compat.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "89eccedb1b7d47268a3f112333f09c5a05d1ac71d6956fcd5be0a6d8026338d7",
+        "size_in_bytes": 2764,
+        "sha256_in_prefix": "89eccedb1b7d47268a3f112333f09c5a05d1ac71d6956fcd5be0a6d8026338d7"
+      },
+      {
+        "_path": "Lib/site-packages/backports/zstd/__pycache__/_shutil.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "12798f197bcb2c3f1db2f611d19f318f6382c028d7b58f1cbb0df6240afb0169",
+        "size_in_bytes": 7417,
+        "sha256_in_prefix": "12798f197bcb2c3f1db2f611d19f318f6382c028d7b58f1cbb0df6240afb0169"
+      },
+      {
+        "_path": "Lib/site-packages/backports/zstd/__pycache__/_streams.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "dd6fa6805b9d3b5b06fa5c813c0d481c1bc0a29dd528bb47f6fdda8b57a8bdb8",
+        "size_in_bytes": 8102,
+        "sha256_in_prefix": "dd6fa6805b9d3b5b06fa5c813c0d481c1bc0a29dd528bb47f6fdda8b57a8bdb8"
+      },
+      {
+        "_path": "Lib/site-packages/backports/zstd/__pycache__/_zstd.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "007d5fd2800e4a11ff35395e7ede897fa53e3a76df8bebe4fc2dc76a33943065",
+        "size_in_bytes": 1900,
+        "sha256_in_prefix": "007d5fd2800e4a11ff35395e7ede897fa53e3a76df8bebe4fc2dc76a33943065"
+      },
+      {
+        "_path": "Lib/site-packages/backports/zstd/__pycache__/_zstdfile.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "61964cecfe9f10445a60733807ee702cc7c3499f87dd337a0b8db779d670ddf4",
+        "size_in_bytes": 16782,
+        "sha256_in_prefix": "61964cecfe9f10445a60733807ee702cc7c3499f87dd337a0b8db779d670ddf4"
+      },
+      {
+        "_path": "Lib/site-packages/backports/zstd/__pycache__/tarfile.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "bd241fe2b34b915a76ffeec6e854f368ec07a18259d58e0c1ba73696fedbf003",
+        "size_in_bytes": 141471,
+        "sha256_in_prefix": "bd241fe2b34b915a76ffeec6e854f368ec07a18259d58e0c1ba73696fedbf003"
+      },
+      {
+        "_path": "Lib/site-packages/backports/zstd/_cffi/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "29f071e7f109e2312afbd06992fa449698ce7e15d448466cedc6767d72b4f427",
+        "size_in_bytes": 8090,
+        "sha256_in_prefix": "29f071e7f109e2312afbd06992fa449698ce7e15d448466cedc6767d72b4f427"
+      },
+      {
+        "_path": "Lib/site-packages/backports/zstd/_cffi/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "3cddcc861aed367abda1e18eee476c9f8e6b0994220f3907d775a698e0e2fe4a",
+        "size_in_bytes": 9949,
+        "sha256_in_prefix": "3cddcc861aed367abda1e18eee476c9f8e6b0994220f3907d775a698e0e2fe4a"
+      },
+      {
+        "_path": "Lib/site-packages/backports/zstd/_cffi/__pycache__/_blocks_output_buffer.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "9819e89757c7692b21a502124a50a9629d0d6ed60b714c9821b079856a631613",
+        "size_in_bytes": 4516,
+        "sha256_in_prefix": "9819e89757c7692b21a502124a50a9629d0d6ed60b714c9821b079856a631613"
+      },
+      {
+        "_path": "Lib/site-packages/backports/zstd/_cffi/__pycache__/_common.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "562f137aefaab299cee8f3128f8a8d4fe1f0f234021a47b5477c13bb9cda58c1",
+        "size_in_bytes": 7768,
+        "sha256_in_prefix": "562f137aefaab299cee8f3128f8a8d4fe1f0f234021a47b5477c13bb9cda58c1"
+      },
+      {
+        "_path": "Lib/site-packages/backports/zstd/_cffi/__pycache__/buffer.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "d7f5fa4e8d3a1b785e4ed111c57a8049c43b7585b9dc668b168847674a28cbb7",
+        "size_in_bytes": 1701,
+        "sha256_in_prefix": "d7f5fa4e8d3a1b785e4ed111c57a8049c43b7585b9dc668b168847674a28cbb7"
+      },
+      {
+        "_path": "Lib/site-packages/backports/zstd/_cffi/__pycache__/compressor.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "684fb63f500068aae97b92f2d4e4f9dcdb9d3abb9aaa8b2b11f1ca54bc5deb50",
+        "size_in_bytes": 16244,
+        "sha256_in_prefix": "684fb63f500068aae97b92f2d4e4f9dcdb9d3abb9aaa8b2b11f1ca54bc5deb50"
+      },
+      {
+        "_path": "Lib/site-packages/backports/zstd/_cffi/__pycache__/decompressor.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "6ca8d2d4ebd8f85f4d9225e41747edd02c9181e95ed117fc3cf0475af8a51984",
+        "size_in_bytes": 14463,
+        "sha256_in_prefix": "6ca8d2d4ebd8f85f4d9225e41747edd02c9181e95ed117fc3cf0475af8a51984"
+      },
+      {
+        "_path": "Lib/site-packages/backports/zstd/_cffi/__pycache__/zstddict.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "47378212eba1763e7cc7e4e1dd587655ec27ca0d22501b500c6ebe3ccfaf1a2d",
+        "size_in_bytes": 8829,
+        "sha256_in_prefix": "47378212eba1763e7cc7e4e1dd587655ec27ca0d22501b500c6ebe3ccfaf1a2d"
+      },
+      {
+        "_path": "Lib/site-packages/backports/zstd/_cffi/_blocks_output_buffer.py",
+        "path_type": "hardlink",
+        "sha256": "4669fbd2f3d383618d11dbe2d902983d2b0509d853fcec8da79bbcea636979ba",
+        "size_in_bytes": 3403,
+        "sha256_in_prefix": "4669fbd2f3d383618d11dbe2d902983d2b0509d853fcec8da79bbcea636979ba"
+      },
+      {
+        "_path": "Lib/site-packages/backports/zstd/_cffi/_common.py",
+        "path_type": "hardlink",
+        "sha256": "5953dde675fafe0d670669659b5c22de5be76c3e0d745cd61e7902be0016e780",
+        "size_in_bytes": 4848,
+        "sha256_in_prefix": "5953dde675fafe0d670669659b5c22de5be76c3e0d745cd61e7902be0016e780"
+      },
+      {
+        "_path": "Lib/site-packages/backports/zstd/_cffi/buffer.py",
+        "path_type": "hardlink",
+        "sha256": "114f447abc4ed6a61c44ead4e82721cb87427d1b5d6242d646f36166a539552c",
+        "size_in_bytes": 797,
+        "sha256_in_prefix": "114f447abc4ed6a61c44ead4e82721cb87427d1b5d6242d646f36166a539552c"
+      },
+      {
+        "_path": "Lib/site-packages/backports/zstd/_cffi/compressor.py",
+        "path_type": "hardlink",
+        "sha256": "2f9e539afb484619961350dff8d98b277fdae11851422830706f5c47882916b6",
+        "size_in_bytes": 13338,
+        "sha256_in_prefix": "2f9e539afb484619961350dff8d98b277fdae11851422830706f5c47882916b6"
+      },
+      {
+        "_path": "Lib/site-packages/backports/zstd/_cffi/decompressor.py",
+        "path_type": "hardlink",
+        "sha256": "2f2f861f1b49b8a362d4e9d5f648ded80c78d73b8080e3b135830e9d011697eb",
+        "size_in_bytes": 12955,
+        "sha256_in_prefix": "2f2f861f1b49b8a362d4e9d5f648ded80c78d73b8080e3b135830e9d011697eb"
+      },
+      {
+        "_path": "Lib/site-packages/backports/zstd/_cffi/zstddict.py",
+        "path_type": "hardlink",
+        "sha256": "030f36aa509be2d61de6d1eeecd931754aca7d4ab08e8ee7cdf7c38fb4142def",
+        "size_in_bytes": 5989,
+        "sha256_in_prefix": "030f36aa509be2d61de6d1eeecd931754aca7d4ab08e8ee7cdf7c38fb4142def"
+      },
+      {
+        "_path": "Lib/site-packages/backports/zstd/_compat.py",
+        "path_type": "hardlink",
+        "sha256": "353bc2e5dc2231f2d9245f038b435e27beb99c4aac044df5bcd4f305d03c71b3",
+        "size_in_bytes": 2682,
+        "sha256_in_prefix": "353bc2e5dc2231f2d9245f038b435e27beb99c4aac044df5bcd4f305d03c71b3"
+      },
+      {
+        "_path": "Lib/site-packages/backports/zstd/_shutil.py",
+        "path_type": "hardlink",
+        "sha256": "ae514e668125d77ff51fb68fd8cb5b420e7e0e06783851651e825dc45cc76576",
+        "size_in_bytes": 4903,
+        "sha256_in_prefix": "ae514e668125d77ff51fb68fd8cb5b420e7e0e06783851651e825dc45cc76576"
+      },
+      {
+        "_path": "Lib/site-packages/backports/zstd/_streams.py",
+        "path_type": "hardlink",
+        "sha256": "8b8e943815c748d030e540a023400cb87fb13f75c2f0615a63ec42ef9f156c92",
+        "size_in_bytes": 5670,
+        "sha256_in_prefix": "8b8e943815c748d030e540a023400cb87fb13f75c2f0615a63ec42ef9f156c92"
+      },
+      {
+        "_path": "Lib/site-packages/backports/zstd/_zstd.cp311-win_amd64.pyd",
+        "path_type": "hardlink",
+        "sha256": "39e628fbadc95da621c553c52d9d6f4958c128f08c2928b1c98b59c3b753ff5a",
+        "size_in_bytes": 58368,
+        "sha256_in_prefix": "39e628fbadc95da621c553c52d9d6f4958c128f08c2928b1c98b59c3b753ff5a"
+      },
+      {
+        "_path": "Lib/site-packages/backports/zstd/_zstd.py",
+        "path_type": "hardlink",
+        "sha256": "a01fae6f16979b0d3e8957e00a62141818e511b9c5e1ba5de79f101cad92a455",
+        "size_in_bytes": 1095,
+        "sha256_in_prefix": "a01fae6f16979b0d3e8957e00a62141818e511b9c5e1ba5de79f101cad92a455"
+      },
+      {
+        "_path": "Lib/site-packages/backports/zstd/_zstdfile.py",
+        "path_type": "hardlink",
+        "sha256": "17bcf6700e301ba6387b69c4365499dbac4e33bc9b439f3b9c9348e32d6d9b7d",
+        "size_in_bytes": 12305,
+        "sha256_in_prefix": "17bcf6700e301ba6387b69c4365499dbac4e33bc9b439f3b9c9348e32d6d9b7d"
+      },
+      {
+        "_path": "Lib/site-packages/backports/zstd/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "Lib/site-packages/backports/zstd/tarfile.py",
+        "path_type": "hardlink",
+        "sha256": "8d96b005524fd207d428c6e8374771c2c4cf9a7537626f2c3fadf23a1f6d0c8f",
+        "size_in_bytes": 118573,
+        "sha256_in_prefix": "8d96b005524fd207d428c6e8374771c2c4cf9a7537626f2c3fadf23a1f6d0c8f"
+      },
+      {
+        "_path": "Lib/site-packages/backports/zstd/tarfile.pyi",
+        "path_type": "hardlink",
+        "sha256": "271992defcfda54cd4e91b32edbdb14a0399306bcc975c456d236d0092075c86",
+        "size_in_bytes": 27836,
+        "sha256_in_prefix": "271992defcfda54cd4e91b32edbdb14a0399306bcc975c456d236d0092075c86"
+      },
+      {
+        "_path": "Lib/site-packages/backports/zstd/zipfile/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e6f5b5e60c6b174085344184c56d516cc221d09f0616716568efbbc5d8aee8c2",
+        "size_in_bytes": 93010,
+        "sha256_in_prefix": "e6f5b5e60c6b174085344184c56d516cc221d09f0616716568efbbc5d8aee8c2"
+      },
+      {
+        "_path": "Lib/site-packages/backports/zstd/zipfile/__init__.pyi",
+        "path_type": "hardlink",
+        "sha256": "98b854f0a1b46d874597fdef377d1dde317414c2ff48e4dbaee153179b978a76",
+        "size_in_bytes": 8777,
+        "sha256_in_prefix": "98b854f0a1b46d874597fdef377d1dde317414c2ff48e4dbaee153179b978a76"
+      },
+      {
+        "_path": "Lib/site-packages/backports/zstd/zipfile/__main__.py",
+        "path_type": "hardlink",
+        "sha256": "e418cdbb27adf0063e3cec28179ac6b7bdb6ac743bb49d157f450551fcf38be2",
+        "size_in_bytes": 58,
+        "sha256_in_prefix": "e418cdbb27adf0063e3cec28179ac6b7bdb6ac743bb49d157f450551fcf38be2"
+      },
+      {
+        "_path": "Lib/site-packages/backports/zstd/zipfile/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "f9706e115e22476261dfde3af6422195391f02ec3edd12a6f7676d349e3e78fd",
+        "size_in_bytes": 113296,
+        "sha256_in_prefix": "f9706e115e22476261dfde3af6422195391f02ec3edd12a6f7676d349e3e78fd"
+      },
+      {
+        "_path": "Lib/site-packages/backports/zstd/zipfile/__pycache__/__main__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "09190af71ef8e963baf35a73378a472fb0f749d0a3e850766f6a4495292288b8",
+        "size_in_bytes": 345,
+        "sha256_in_prefix": "09190af71ef8e963baf35a73378a472fb0f749d0a3e850766f6a4495292288b8"
+      },
+      {
+        "_path": "Lib/site-packages/backports/zstd/zipfile/_path/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "0a50ad8096d7db5b2798909331d56d37992bcc7adaf5462243b37bb1dfc7b0b0",
+        "size_in_bytes": 11973,
+        "sha256_in_prefix": "0a50ad8096d7db5b2798909331d56d37992bcc7adaf5462243b37bb1dfc7b0b0"
+      },
+      {
+        "_path": "Lib/site-packages/backports/zstd/zipfile/_path/__init__.pyi",
+        "path_type": "hardlink",
+        "sha256": "c31c375307735902cd135571f87b09dd50e09c1784db07c796e61db4b734c3f5",
+        "size_in_bytes": 2715,
+        "sha256_in_prefix": "c31c375307735902cd135571f87b09dd50e09c1784db07c796e61db4b734c3f5"
+      },
+      {
+        "_path": "Lib/site-packages/backports/zstd/zipfile/_path/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "8d3576250343d55162a2517c9503179d7e8b2b07f7227f2ddc42b3873af5f11a",
+        "size_in_bytes": 22135,
+        "sha256_in_prefix": "8d3576250343d55162a2517c9503179d7e8b2b07f7227f2ddc42b3873af5f11a"
+      },
+      {
+        "_path": "Lib/site-packages/backports/zstd/zipfile/_path/__pycache__/glob.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "e1991231d750ecf8109425d0eeab27a9aaafe89c804f2c3f043a3469d204749d",
+        "size_in_bytes": 6027,
+        "sha256_in_prefix": "e1991231d750ecf8109425d0eeab27a9aaafe89c804f2c3f043a3469d204749d"
+      },
+      {
+        "_path": "Lib/site-packages/backports/zstd/zipfile/_path/glob.py",
+        "path_type": "hardlink",
+        "sha256": "edefea638f250b9e011526141d83b222a06466a68e357b6d780a8b4173d802f7",
+        "size_in_bytes": 3314,
+        "sha256_in_prefix": "edefea638f250b9e011526141d83b222a06466a68e357b6d780a8b4173d802f7"
+      },
+      {
+        "_path": "Lib/site-packages/backports/zstd/zipfile/_path/glob.pyi",
+        "path_type": "hardlink",
+        "sha256": "e8f5c0eee1f9df4edeeec58f387cb9d26d55a8603cdb25736a80c92648071f8d",
+        "size_in_bytes": 671,
+        "sha256_in_prefix": "e8f5c0eee1f9df4edeeec58f387cb9d26d55a8603cdb25736a80c92648071f8d"
+      },
+      {
+        "_path": "Lib/site-packages/backports_zstd-1.6.0.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+        "size_in_bytes": 6,
+        "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc"
+      },
+      {
+        "_path": "Lib/site-packages/backports_zstd-1.6.0.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "6efc3fe42e748f32509bc4f3201b9a165b06857fef3e2884997f7fe6f0543830",
+        "size_in_bytes": 7036,
+        "sha256_in_prefix": "6efc3fe42e748f32509bc4f3201b9a165b06857fef3e2884997f7fe6f0543830"
+      },
+      {
+        "_path": "Lib/site-packages/backports_zstd-1.6.0.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "e12d2864ecd4519ca76b542245f0d81af89eeb146d560a98a4d475bb74074cfb",
+        "size_in_bytes": 4172,
+        "sha256_in_prefix": "e12d2864ecd4519ca76b542245f0d81af89eeb146d560a98a4d475bb74074cfb"
+      },
+      {
+        "_path": "Lib/site-packages/backports_zstd-1.6.0.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "Lib/site-packages/backports_zstd-1.6.0.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "5c75cc289537ca8561d596a70574c9e5b0c66faee8118b45d52e9b77c6b88b32",
+        "size_in_bytes": 101,
+        "sha256_in_prefix": "5c75cc289537ca8561d596a70574c9e5b0c66faee8118b45d52e9b77c6b88b32"
+      },
+      {
+        "_path": "Lib/site-packages/backports_zstd-1.6.0.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "d6a13445d17bba64c7f979ccf49f37d01b81f0d6191245ace661bd7b019ede68",
+        "size_in_bytes": 90,
+        "sha256_in_prefix": "d6a13445d17bba64c7f979ccf49f37d01b81f0d6191245ace661bd7b019ede68"
+      },
+      {
+        "_path": "Lib/site-packages/backports_zstd-1.6.0.dist-info/licenses/LICENSE.txt",
+        "path_type": "hardlink",
+        "sha256": "b0e25a78cffb43f4d92de8b61ccfa1f1f98ecbc22330b54b5251e7b6ba010231",
+        "size_in_bytes": 13804,
+        "sha256_in_prefix": "b0e25a78cffb43f4d92de8b61ccfa1f1f98ecbc22330b54b5251e7b6ba010231"
+      },
+      {
+        "_path": "Lib/site-packages/backports_zstd-1.6.0.dist-info/licenses/LICENSE_zstd.txt",
+        "path_type": "hardlink",
+        "sha256": "836cbda972f74261a12b706adaa7c73daea536ea9640c9a0dcb77b68105be051",
+        "size_in_bytes": 1761,
+        "sha256_in_prefix": "836cbda972f74261a12b706adaa7c73daea536ea9640c9a0dcb77b68105be051"
+      },
+      {
+        "_path": "Lib/site-packages/backports_zstd-1.6.0.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "7068da2cc3a8051d452b4029a23b73595995893b49ec91882bf1f05e212cbed5",
+        "size_in_bytes": 10,
+        "sha256_in_prefix": "7068da2cc3a8051d452b4029a23b73595995893b49ec91882bf1f05e212cbed5"
+      }
+    ]
+  },
+  "link": {
+    "source": "C:\\Users\\vedan\\.conda\\pkgs\\backports.zstd-1.6.0-py311h71c1bcc_0",
+    "type": 1
+  }
+}

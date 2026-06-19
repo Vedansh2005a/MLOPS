@@ -1,0 +1,246 @@
+{
+  "name": "pywinpty",
+  "version": "2.0.15",
+  "build": "py311hda3d55a_1",
+  "build_number": 1,
+  "channel": "https://conda.anaconda.org/conda-forge/win-64",
+  "subdir": "win-64",
+  "fn": "pywinpty-2.0.15-py311hda3d55a_1.conda",
+  "md5": "e5dd9afed138ff193d4593f1b15a388b",
+  "url": "https://conda.anaconda.org/conda-forge/win-64/pywinpty-2.0.15-py311hda3d55a_1.conda",
+  "sha256": "b1f6b3a907e36f7af486faf3892f47fab42993c13c934cc19855bbae227f2b18",
+  "depends": [
+    "python >=3.11,<3.12.0a0",
+    "python_abi 3.11.* *_cp311",
+    "ucrt >=10.0.20348.0",
+    "vc >=14.2,<15",
+    "vc14_runtime >=14.29.30139",
+    "winpty"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1759557817579,
+  "size": 215911,
+  "_requested_specs": [],
+  "package_tarball_full_path": "C:\\Users\\vedan\\.conda\\pkgs\\pywinpty-2.0.15-py311hda3d55a_1.conda",
+  "extracted_package_dir": "C:\\Users\\vedan\\.conda\\pkgs\\pywinpty-2.0.15-py311hda3d55a_1",
+  "files": [
+    "Lib/site-packages/pywinpty-2.0.15.dist-info/INSTALLER",
+    "Lib/site-packages/pywinpty-2.0.15.dist-info/METADATA",
+    "Lib/site-packages/pywinpty-2.0.15.dist-info/RECORD",
+    "Lib/site-packages/pywinpty-2.0.15.dist-info/REQUESTED",
+    "Lib/site-packages/pywinpty-2.0.15.dist-info/WHEEL",
+    "Lib/site-packages/pywinpty-2.0.15.dist-info/direct_url.json",
+    "Lib/site-packages/winpty/__init__.py",
+    "Lib/site-packages/winpty/__pycache__/__init__.cpython-310.pyc",
+    "Lib/site-packages/winpty/__pycache__/__init__.cpython-311.pyc",
+    "Lib/site-packages/winpty/__pycache__/enums.cpython-310.pyc",
+    "Lib/site-packages/winpty/__pycache__/enums.cpython-311.pyc",
+    "Lib/site-packages/winpty/__pycache__/ptyprocess.cpython-310.pyc",
+    "Lib/site-packages/winpty/__pycache__/ptyprocess.cpython-311.pyc",
+    "Lib/site-packages/winpty/enums.py",
+    "Lib/site-packages/winpty/ptyprocess.py",
+    "Lib/site-packages/winpty/tests/__init__.py",
+    "Lib/site-packages/winpty/tests/__pycache__/__init__.cpython-310.pyc",
+    "Lib/site-packages/winpty/tests/__pycache__/__init__.cpython-311.pyc",
+    "Lib/site-packages/winpty/tests/__pycache__/test_pty.cpython-310.pyc",
+    "Lib/site-packages/winpty/tests/__pycache__/test_pty.cpython-311.pyc",
+    "Lib/site-packages/winpty/tests/__pycache__/test_ptyprocess.cpython-310.pyc",
+    "Lib/site-packages/winpty/tests/__pycache__/test_ptyprocess.cpython-311.pyc",
+    "Lib/site-packages/winpty/tests/test_pty.py",
+    "Lib/site-packages/winpty/tests/test_ptyprocess.py",
+    "Lib/site-packages/winpty/winpty.cp311-win_amd64.pyd",
+    "Lib/site-packages/winpty/winpty.pyi"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "Lib/site-packages/pywinpty-2.0.15.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "Lib/site-packages/pywinpty-2.0.15.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "da018023a8af6663717d6df9e33f557284db8b42917896617c4fa4226dd156f2",
+        "size_in_bytes": 5038,
+        "sha256_in_prefix": "da018023a8af6663717d6df9e33f557284db8b42917896617c4fa4226dd156f2"
+      },
+      {
+        "_path": "Lib/site-packages/pywinpty-2.0.15.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "fcab13699a5323915cac214f50b57facb2b51f0d926d01753ab998573733c47e",
+        "size_in_bytes": 1445,
+        "sha256_in_prefix": "fcab13699a5323915cac214f50b57facb2b51f0d926d01753ab998573733c47e"
+      },
+      {
+        "_path": "Lib/site-packages/pywinpty-2.0.15.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "Lib/site-packages/pywinpty-2.0.15.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "985ef861a86c2423c60e47f5e41e41e1551c4883db64d3c8a6da9f2347db0488",
+        "size_in_bytes": 96,
+        "sha256_in_prefix": "985ef861a86c2423c60e47f5e41e41e1551c4883db64d3c8a6da9f2347db0488"
+      },
+      {
+        "_path": "Lib/site-packages/pywinpty-2.0.15.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "4f03b04760d3492851a00f39ea13514126e4f888bb192c3a19bbc537b28955ba",
+        "size_in_bytes": 299,
+        "sha256_in_prefix": "4f03b04760d3492851a00f39ea13514126e4f888bb192c3a19bbc537b28955ba"
+      },
+      {
+        "_path": "Lib/site-packages/winpty/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "7129052418d3616560ece2595f7d88e5bade71ec4462bf4e6489f2db227e1c68",
+        "size_in_bytes": 379,
+        "sha256_in_prefix": "7129052418d3616560ece2595f7d88e5bade71ec4462bf4e6489f2db227e1c68"
+      },
+      {
+        "_path": "Lib/site-packages/winpty/__pycache__/__init__.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "ac2505808d3bb971de3516aa73b77daa570aefa8bfd67637593728722e2a4e0f",
+        "size_in_bytes": 519,
+        "sha256_in_prefix": "ac2505808d3bb971de3516aa73b77daa570aefa8bfd67637593728722e2a4e0f"
+      },
+      {
+        "_path": "Lib/site-packages/winpty/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "63f41ac958c20a3b8735ab390748c2c3b227933b9342fce68787c0e69c06d7e9",
+        "size_in_bytes": 682,
+        "sha256_in_prefix": "63f41ac958c20a3b8735ab390748c2c3b227933b9342fce68787c0e69c06d7e9"
+      },
+      {
+        "_path": "Lib/site-packages/winpty/__pycache__/enums.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "86f20b3737fdd5420543ed8ec44e9793cd7fa75eb746d3aeb2679ff28e38aba6",
+        "size_in_bytes": 1192,
+        "sha256_in_prefix": "86f20b3737fdd5420543ed8ec44e9793cd7fa75eb746d3aeb2679ff28e38aba6"
+      },
+      {
+        "_path": "Lib/site-packages/winpty/__pycache__/enums.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "e4e020ead18d38009a0c1f86d8dfb0b2483e6c730f654ce289d28c4002d5df27",
+        "size_in_bytes": 1641,
+        "sha256_in_prefix": "e4e020ead18d38009a0c1f86d8dfb0b2483e6c730f654ce289d28c4002d5df27"
+      },
+      {
+        "_path": "Lib/site-packages/winpty/__pycache__/ptyprocess.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "966764103df31b7af7a7f73c16640e153e65d062efc422c350d2c52184b14f9d",
+        "size_in_bytes": 10223,
+        "sha256_in_prefix": "966764103df31b7af7a7f73c16640e153e65d062efc422c350d2c52184b14f9d"
+      },
+      {
+        "_path": "Lib/site-packages/winpty/__pycache__/ptyprocess.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "bdd1dd3f5756cba1686b3beae0b66a9a1a6c5ddcfbf1cd1d93d5019a2685fd9c",
+        "size_in_bytes": 16497,
+        "sha256_in_prefix": "bdd1dd3f5756cba1686b3beae0b66a9a1a6c5ddcfbf1cd1d93d5019a2685fd9c"
+      },
+      {
+        "_path": "Lib/site-packages/winpty/enums.py",
+        "path_type": "hardlink",
+        "sha256": "2f64cd5e1180d8ba1bb02a53c754e6f42ec28e0fbd3b99fd786382feb8632516",
+        "size_in_bytes": 1805,
+        "sha256_in_prefix": "2f64cd5e1180d8ba1bb02a53c754e6f42ec28e0fbd3b99fd786382feb8632516"
+      },
+      {
+        "_path": "Lib/site-packages/winpty/ptyprocess.py",
+        "path_type": "hardlink",
+        "sha256": "4609463a840b77573e6a0737403a92ce7b49f5877315bab88722bc430855da2a",
+        "size_in_bytes": 11656,
+        "sha256_in_prefix": "4609463a840b77573e6a0737403a92ce7b49f5877315bab88722bc430855da2a"
+      },
+      {
+        "_path": "Lib/site-packages/winpty/tests/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "81620409e268e07dce5bf7c253d77f207eca463101216e79a3e8fafa6cfd702c",
+        "size_in_bytes": 51,
+        "sha256_in_prefix": "81620409e268e07dce5bf7c253d77f207eca463101216e79a3e8fafa6cfd702c"
+      },
+      {
+        "_path": "Lib/site-packages/winpty/tests/__pycache__/__init__.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "9327020c958ecdb4016984d969dc3b3b3a3d1bb6bed0b489289a95cd8dc98072",
+        "size_in_bytes": 167,
+        "sha256_in_prefix": "9327020c958ecdb4016984d969dc3b3b3a3d1bb6bed0b489289a95cd8dc98072"
+      },
+      {
+        "_path": "Lib/site-packages/winpty/tests/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "858c05e46713dfbf1bc2d269475e3dd5e55d4a7a5f84e30455c6dd0afdecfeac",
+        "size_in_bytes": 222,
+        "sha256_in_prefix": "858c05e46713dfbf1bc2d269475e3dd5e55d4a7a5f84e30455c6dd0afdecfeac"
+      },
+      {
+        "_path": "Lib/site-packages/winpty/tests/__pycache__/test_pty.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "80b43f5727f475db5d388042bd1a67ee26d9b0bfc0512c1e40e3d0610d993e13",
+        "size_in_bytes": 3169,
+        "sha256_in_prefix": "80b43f5727f475db5d388042bd1a67ee26d9b0bfc0512c1e40e3d0610d993e13"
+      },
+      {
+        "_path": "Lib/site-packages/winpty/tests/__pycache__/test_pty.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "e4bcc71a65c11bf0d1d6834081b145cd2b4f2dd298fcf3c8580e34b1f2a5c8ff",
+        "size_in_bytes": 6382,
+        "sha256_in_prefix": "e4bcc71a65c11bf0d1d6834081b145cd2b4f2dd298fcf3c8580e34b1f2a5c8ff"
+      },
+      {
+        "_path": "Lib/site-packages/winpty/tests/__pycache__/test_ptyprocess.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "ebc8029fc30d646bc64e4ec0b2c7d99609cc1ce9a2b2409c258b4b842ba900cc",
+        "size_in_bytes": 6100,
+        "sha256_in_prefix": "ebc8029fc30d646bc64e4ec0b2c7d99609cc1ce9a2b2409c258b4b842ba900cc"
+      },
+      {
+        "_path": "Lib/site-packages/winpty/tests/__pycache__/test_ptyprocess.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "8b6120dcbec360747f861fe7be437350cc6d5ed3f0b6d510b02ad1a107ceed0d",
+        "size_in_bytes": 12732,
+        "sha256_in_prefix": "8b6120dcbec360747f861fe7be437350cc6d5ed3f0b6d510b02ad1a107ceed0d"
+      },
+      {
+        "_path": "Lib/site-packages/winpty/tests/test_pty.py",
+        "path_type": "hardlink",
+        "sha256": "a6fed575e3506e1396d49b6c58d6f162cc6f86c2b3c231be5764d0b60a4b0724",
+        "size_in_bytes": 3566,
+        "sha256_in_prefix": "a6fed575e3506e1396d49b6c58d6f162cc6f86c2b3c231be5764d0b60a4b0724"
+      },
+      {
+        "_path": "Lib/site-packages/winpty/tests/test_ptyprocess.py",
+        "path_type": "hardlink",
+        "sha256": "b76bc8222c8d4c219bd115f0a809a3d318ef8c9753746de24663fd301e3a2428",
+        "size_in_bytes": 5655,
+        "sha256_in_prefix": "b76bc8222c8d4c219bd115f0a809a3d318ef8c9753746de24663fd301e3a2428"
+      },
+      {
+        "_path": "Lib/site-packages/winpty/winpty.cp311-win_amd64.pyd",
+        "path_type": "hardlink",
+        "sha256": "886cfaece1892d46cc40cca63569d05d93c265aeb6811bebd2026fe233cd8e66",
+        "size_in_bytes": 528384,
+        "sha256_in_prefix": "886cfaece1892d46cc40cca63569d05d93c265aeb6811bebd2026fe233cd8e66"
+      },
+      {
+        "_path": "Lib/site-packages/winpty/winpty.pyi",
+        "path_type": "hardlink",
+        "sha256": "5d166336e5563f103a05dd3f0d6af4007db1d36502e8d7f232d652ca43279780",
+        "size_in_bytes": 1366,
+        "sha256_in_prefix": "5d166336e5563f103a05dd3f0d6af4007db1d36502e8d7f232d652ca43279780"
+      }
+    ]
+  },
+  "link": {
+    "source": "C:\\Users\\vedan\\.conda\\pkgs\\pywinpty-2.0.15-py311hda3d55a_1",
+    "type": 1
+  }
+}
