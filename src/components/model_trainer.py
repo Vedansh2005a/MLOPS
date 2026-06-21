@@ -32,8 +32,8 @@ class ModelTrainer:
             X_train, y_train, X_test, y_test = (
                 train_array[:, :-1],
                 train_array[:, -1],
-                train_array[:, :-1],
-                train_array[:, -1]
+                test_array[:, :-1],
+                test_array[:, -1],
             )
             
             models = {
@@ -48,7 +48,7 @@ class ModelTrainer:
             
             params = {
                 "Decision Tree": {
-                    'criterion': ['squared_error', 'friedman_mse', 'absolute_error', 'poisson'],
+                    'criterion': ['squared_error', 'absolute_error', 'poisson'],
                 },
                 "Random Forest": {
                     'n_estimators': [8, 16, 32, 64, 128, 256]
