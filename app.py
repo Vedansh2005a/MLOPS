@@ -1,9 +1,6 @@
-import pickle
-import numpy as np
-from flask import Flask,Request,request,render_template
-import pandas as pd
-from sklearn.preprocessing import StandardScaler
-from src.pipeline.predict_pipeline import CustomData,PredictPipeline
+from flask import Flask, request, render_template
+
+from src.pipeline.predict_pipeline import CustomData, PredictPipeline
 ##entry point
 application=Flask(__name__)
 app=application
@@ -24,8 +21,8 @@ def predict_datapoint():
             parental_level_of_education=request.form.get('parental_level_of_education'),
             lunch=request.form.get('lunch'),
             test_preparation_course=request.form.get('test_preparation_course'),
-            reading_score=float(request.form.get('writing_score')),
-            writing_score=float(request.form.get('reading_score'))
+            reading_score=float(request.form.get('reading_score')),
+            writing_score=float(request.form.get('writing_score')),
 
         )
         pred_df=data.get_data_as_data_frame()
@@ -40,6 +37,10 @@ def predict_datapoint():
     
 
 if __name__=="__main__":
-    app.run(host="0.0.0.0")        
+    HOST = "127.0.0.1"
+    PORT = 8080
+    url = f"http://{HOST}:{PORT}"
+    print(f"\n>>> Open in browser: {url}\n", flush=True)
+    app.run(debug=True, host=HOST, port=PORT)
     
     
