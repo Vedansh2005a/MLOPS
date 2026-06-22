@@ -25,7 +25,11 @@ class DataIngestion:
         logging.info("Entered the data ingestion method or component")
         try:
             # Reading the dataset
-            df = pd.read_csv(r'D:\MLOPS\notebook\StudentsPerformance.csv')
+            project_root = os.path.dirname(
+                os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+            )
+            dataset_path = os.path.join(project_root, "notebook", "StudentsPerformance.csv")
+            df = pd.read_csv(dataset_path)
             logging.info("Read the dataset as DataFrame")
             
             # Create the artifact directory if it doesn't exist

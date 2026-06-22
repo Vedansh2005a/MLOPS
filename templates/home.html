@@ -66,7 +66,7 @@
             </select>
         </div>
         <div class="mb-3">
-            <label class="form-label">Lunch Type</label>
+            <label  class="form-label">Lunch Type</label>
             <select class="form-control" name="lunch" placeholder="Enter you Lunch" required>
                 <option class="placeholder" selected disabled value="">Select Lunch Type</option>
                 <option value="free/reduced">
@@ -91,21 +91,22 @@
             </select>
         </div>
         <div class="mb-3">
-            <label class="form-label">Writing Score out of 100</label>
+            <label class="form-label">Reading Score out of 100</label>
             <input class="form-control" type="number" name="reading_score"
-                placeholder="Enter your Reading score" min='0' max='100' />
+                placeholder="Enter your Reading score" min='0' max='100' required />
         </div>
         <div class="mb-3">
-            <label class="form-label">Reading Score out of 100</label>
+            <label class="form-label">Writing Score out of 100</label>
             <input class="form-control" type="number" name="writing_score"
-                placeholder="Enter your Reading Score" min='0' max='100' />
+                placeholder="Enter your Writing score" min='0' max='100' required />
         </div>
         <div class="mb-3">
             <input class="btn btn-primary" type="submit" value="Predict your Maths Score" required />
         </div>
     </form>
     <h2>
-       THE  prediction is {{results}}
+       THE prediction is {{ results }}
     </h2>
-   <body>
+    </div>
+</body>
 </html>
